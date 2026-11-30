@@ -1,0 +1,287 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    color: inherit;
+}
+.header{
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    background-color: white;
+    position: sticky;
+    top: 0px;
+}
+.Mlogo{
+   width: 53px;
+   height: 36px;
+   margin-left: 50px;
+   background: url(https://constant.myntassets.com/web/assets/img/MyntraWebSprite_27_01_2021.png);
+   background-size: 1404px 105px;
+   background-position: -462px 0;
+}
+.nav{
+    font-size: 18px;
+    margin-left: 60px;
+}
+.nav ul{
+    display: flex;
+    gap: 40px;
+}
+.searchbar{
+    width: 500px;
+    height: 40px;
+    margin-left: 30px;
+    border: 1px solid #f5f5f6;
+    display: flex;
+    border-radius: 5px;
+    background-color:#f5f5f6 ;
+}
+.srchicon{
+    width:40px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.search{
+    width: 100%;
+    height: 100%;
+    background-color: chartreuse;
+    border: 1px solid #f5f5f6;
+    border-radius:7px;
+}
+.searchimp{
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    padding-left: 15px;
+    color:gray ;
+    font-size: 17px;
+}
+.RSicon{
+    width: 170px;
+    height: 40px;
+    margin-left: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.user{
+    width: 30px;
+    height: 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.topsection{
+    width: 100%;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    padding-left: 20px;
+}
+.mainbanner{
+    width: 100%;
+    height: 354px;
+    margin-top: 40px;
+}
+.cashback{
+    width: 1100px;
+    height: 113px;
+}
+.shopping{
+    width: 100%;
+    height: 2700px;
+    margin-top: 15px;
+}
+.cb{
+   margin-top: 90px; 
+}
+.maintxt{
+    width: 100%;
+    height: 44.4px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+.mt{
+    padding-left: 30px;
+    color: #3e4152;
+    word-spacing: 2px;
+    font-size: 28.8px;
+    letter-spacing: 4.3px;
+}
+.list1{
+    width: 1520px;
+    height: 331px;
+    display: flex;
+}
+.it1{
+    width: 253px;
+    height: 331px;
+    margin-left: 50px;
+}
+.it2{
+    width: 253px;
+    height: 331px;
+    margin-left: -10px;
+}
+.listl{
+    width:100%;
+    height: 340px;
+    display: flex;
+}
+.item-l{
+    width: 260px;
+    height: 331px;
+    margin-left: 400px;
+}
+.it02{
+     width: 260px;
+    height: 331px;
+    margin-left: 10px;
+}
+.item-2{
+    width: 260px;
+    height: 331px;
+}
+.download{
+    width: 100%;
+    height: 259px;
+}
+.fixed{
+    position: fixed;
+    bottom: 70px;
+    right: 20px;
+    background-color: dodgerblue;
+    width:50px ;
+    height:50px ;
+    border-radius: 50%;
+    padding: 10px 10px;
+    font-size: 25px;
+    color: white;
+}
+.footer{
+    width: 1520.8px;
+    height: 3603.6px;
+    /* background-color: blueviolet; */
+}
+.topfoot{
+    width: 1080px;
+    height: 500px;
+    /* background-color: brown; */
+    margin: auto;
+    margin-top: 330px;
+    display: flex;
+}
+ul{
+    padding-top: 30px;
+    color: #282c3f;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 15px;
+}
+.li1{
+    padding-top: 25px;
+}
+li{
+    color: #696b79;
+    font-size: 15px;
+    padding-bottom: 7px;
+    cursor: pointer;
+}
+.tfcol1{
+    width: 175px;
+    height: 500px;
+    /* background-color: white; */
+}
+.l2{
+    padding-top: 15px;
+}
+.tfcol2{
+    width: 162px;
+    height: 350px;
+    /* background-color: white; */
+}
+.apps{
+    width: 380px;
+    height: 176px;
+    /* background-color:white; */
+    margin-left: 35px;
+}
+.ap{
+    padding-top: 30px;
+    color: #282c3f;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 14px;
+    padding-bottom: 25px;
+}
+.play{
+    width: 282px;
+    height: 46px; 
+    display: flex;
+}
+.forplay{
+    width: 146px;
+    height: 42px;
+    padding-right: 10px;
+}
+.forip{
+    width:122px;
+    height:42px;
+    padding-right: 10px;
+}
+.forsm{
+    display: flex;
+}
+.kit{
+    width: 360px;
+    height: 19px;
+    /* background-color: aqua; */
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-weight: 700;
+    font-size: 12px;
+     display: flex;
+}
+.smi{
+    width: 20px;
+    height: 21px;
+    margin-right: 15px;
+}
+.topr{
+    width: 250px;
+    height: 171px;
+    /* background-color: aquamarine; */
+}
+.trr1{
+    width: 250px;
+    height: 57px;
+    padding-top: 30px;
+    display: flex;
+}
+.c1{
+    width:47px;
+    height:40px;
+    margin-right: 10px;
+}
+.trr2{
+    width: 250px;
+    height: 38px;
+    display: flex;
+    margin-top: 50px;
+}
+.c01{
+    width:48px;
+    height: 49px;
+}
+.c02{
+    margin-left:10px;
+}
